@@ -1,0 +1,5 @@
+fastapi
+uvicorn
+playwright
+aiohttp
+python-dotenv
